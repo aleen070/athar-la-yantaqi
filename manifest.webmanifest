@@ -1,0 +1,11 @@
+{
+  "name": "أثر لا ينقطع",
+  "short_name": "أثر",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#faf8f1",
+  "theme_color": "#174c3b",
+  "icons": []
+}

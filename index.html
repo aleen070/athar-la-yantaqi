@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#174c3b">
+<meta name="description" content="أثر لا ينقطع — مساحة يومية للخير والتعلّم والتدبّر.">
+<link rel="manifest" href="manifest.webmanifest">
+<title>أثر لا ينقطع</title>
+<style>
+:root{--green:#174c3b;--green2:#24634d;--mint:#e8f1eb;--cream:#faf8f1;--gold:#c69b52;--ink:#24352e;--muted:#718078;--white:#fff;--line:#e5e9e3;--shadow:0 8px 28px #173f2b12}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.7}
+button{font:inherit;cursor:pointer}a{color:inherit}.app{max-width:900px;margin:auto;min-height:100vh;padding-bottom:88px}
+header{background:linear-gradient(135deg,#174c3b,#28654f);color:white;padding:26px 20px 24px;border-radius:0 0 28px 28px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{display:flex;align-items:center;gap:10px}.mark{width:42px;height:42px;border:1px solid #ffffff66;border-radius:15px;display:grid;place-items:center;font-size:23px}.brand b{font-size:19px}.brand small{display:block;color:#d7e7dc;font-size:11px}
+.pill{border:1px solid #ffffff55;border-radius:30px;padding:5px 10px;font-size:12px;color:#eff8f1}
+header h1{font-size:27px;line-height:1.35;margin:25px 0 5px}header p{color:#e0eee5;margin:0;font-size:14px;max-width:560px}
+main{padding:18px 16px}.section-head{display:flex;align-items:end;justify-content:space-between;margin:22px 2px 12px}.section-head h2{font-size:19px;margin:0}.section-head span{font-size:12px;color:var(--muted)}
+.hero-card{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:18px;box-shadow:var(--shadow)}
+.daily{background:linear-gradient(120deg,#f2ead8,#fbf8ef);border:1px solid #eadfc8}.eyebrow{font-size:12px;color:#8a6a32;font-weight:700}.daily h3{font-size:20px;margin:5px 0}.daily p{margin:0 0 12px;color:#58645c}
+.btn{border:0;border-radius:13px;padding:10px 16px;background:var(--green);color:white;font-weight:650}.btn.light{background:var(--mint);color:var(--green)}.btn.outline{background:transparent;color:var(--green);border:1px solid #b8c9bd}.btn:active{transform:scale(.98)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+.tile{background:white;border:1px solid var(--line);border-radius:18px;padding:15px;text-align:right;min-height:124px;box-shadow:0 3px 12px #173f2b08;display:flex;flex-direction:column;align-items:flex-start}
+.tile .emoji{font-size:25px;margin-bottom:5px}.tile b{font-size:15px}.tile small{color:var(--muted);font-size:12px;margin-top:3px}
+.view{display:none}.view.active{display:block}.back{border:0;background:transparent;color:var(--green);font-weight:700;padding:8px 0}
+.panel{background:white;border:1px solid var(--line);border-radius:18px;padding:17px;margin:12px 0}.panel h3{margin:0 0 8px}.muted{color:var(--muted);font-size:13px}
+.quote{font-size:20px;line-height:1.9;color:var(--green);font-weight:650}
+input,textarea{width:100%;padding:12px;border:1px solid var(--line);border-radius:12px;background:#fff;font:inherit;color:var(--ink)}
+.option{display:block;width:100%;text-align:right;background:#f6f8f5;border:1px solid var(--line);padding:12px;border-radius:12px;margin:8px 0}
+.option.correct{border-color:#5b9b75;background:#edf7ef}.option.wrong{border-color:#d18c82;background:#fff1ef}
+.progress{height:8px;background:#e7ece7;border-radius:9px;overflow:hidden}.progress i{display:block;height:100%;background:var(--green);width:0}
+nav{position:fixed;bottom:0;left:0;right:0;background:#ffffffed;backdrop-filter:blur(12px);border-top:1px solid var(--line);display:flex;justify-content:center;z-index:5;padding:8px max(12px,env(safe-area-inset-right)) calc(8px + env(safe-area-inset-bottom))}
+.navinner{width:min(900px,100%);display:flex;justify-content:space-around}.navbtn{border:0;background:none;color:var(--muted);font-size:11px;display:grid;gap:1px;justify-items:center;padding:3px 12px}.navbtn strong{font-size:20px;font-weight:500}.navbtn.active{color:var(--green);font-weight:800}
+footer{text-align:center;color:var(--muted);font-size:11px;padding:20px}
+.toast{position:fixed;bottom:88px;left:50%;transform:translateX(-50%);background:#203b30;color:white;padding:10px 16px;border-radius:30px;display:none;z-index:9;font-size:13px;white-space:nowrap}
+@media(min-width:650px){main{padding:24px}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}header{padding:32px 28px}}
+</style>
+</head>
+<body>
+<div class="app">
+<header>
+ <div class="top"><div class="brand"><div class="mark">🌿</div><div><b>أثر لا ينقطع</b><small>خيرٌ يمتد، وعلمٌ ينتفع به</small></div></div><span class="pill">مساحة للخير والمعرفة</span></div>
+ <h1>اجعل لليوم أثراً طيباً</h1>
+ <p>خطوات صغيرة من الخير والتعلّم والتدبّر، تصنع أثراً جميلاً بإذن الله.</p>
+</header>
+<main>
+<section id="home" class="view active">
+ <div class="section-head"><h2>أهلاً بك 🌱</h2><span id="today"></span></div>
+ <div class="hero-card daily"><div class="eyebrow">باب الخير اليومي</div><h3 id="deedTitle">ابدأ بابتسامة طيبة</h3><p id="deedText">الكلمة الطيبة والابتسامة من أبواب الخير التي يسهل تقديمها.</p><button class="btn" onclick="completeDeed()">أنجزت هذا الخير ✓</button></div>
+ <div class="section-head"><h2>اكتشف أقسام الأثر</h2><span>اختر ما يناسبك</span></div>
+ <div class="grid">
+  <button class="tile" onclick="openView('good')"><span class="emoji">🤍</span><b>باب الخير</b><small>أعمال بسيطة وأفكار نافعة</small></button>
+  <button class="tile" onclick="openView('reflect')"><span class="emoji">🍃</span><b>وقفة تدبّر</b><small>تأملات وأسئلة للتفكر</small></button>
+  <button class="tile" onclick="openView('learn')"><span class="emoji">📚</span><b>رحلتك في العلم</b><small>مسارات قصيرة للتعلّم</small></button>
+  <button class="tile" onclick="openView('encyclopedia')"><span class="emoji">🔎</span><b>موسوعة لا تتوقف</b><small>معلومات ومعارف متنوعة</small></button>
+  <button class="tile" onclick="openView('quiz')"><span class="emoji">🧠</span><b>تحدي المعرفة</b><small>اختبر معلوماتك</small></button>
+  <button class="tile" onclick="openView('map')"><span class="emoji">🗺️</span><b>خريطة الأثر</b><small>سجّل أثرك اليومي</small></button>
+  <button class="tile" onclick="openView('listen')"><span class="emoji">🎧</span><b>اسمع وتعلّم</b><small>مساحة للاستماع والتعلّم</small></button>
+  <button class="tile" onclick="openView('kids')"><span class="emoji">🌼</span><b>براعم الخير</b><small>أنشطة وقصص للصغار</small></button>
+  <button class="tile" onclick="openView('ramadan')"><span class="emoji">🌙</span><b>رفيق رمضان</b><small>مساحة موسمية لشهر الخير</small></button>
+ </div>
+ <div class="panel"><h3>أثرك حتى الآن</h3><div class="progress"><i id="progressBar"></i></div><p class="muted" id="progressText">أنجزت 0 أعمال خيرية في هذا الجهاز.</p></div>
+</section>
+
+<section id="good" class="view"><button class="back" onclick="openView('home')">→ الرئيسية</button><h2>باب الخير اليومي 🤍</h2><p class="muted">اختر عملاً يسيراً، واجعله عادة طيبة.</p><div id="deedList"></div></section>
+<section id="reflect" class="view"><button class="back" onclick="openView('home')">→ الرئيسية</button><h2>وقفة تدبّر 🍃</h2><div class="panel"><div class="eyebrow">وقفة اليوم</div><p class="quote">ما الأثر الطيب الذي تستطيع تركه في يوم شخص آخر؟</p><p>تأمل في أثر الكلمة الحسنة، والعون، والرفق. ثم اكتب فكرة صغيرة تطبقها اليوم.</p><textarea id="reflection" rows="3" placeholder="اكتب تأملك هنا..."></textarea><button class="btn light" onclick="saveReflection()">حفظ التأمل على جهازي</button></div><p class="muted">التأملات تحفظ محلياً على هذا الجهاز فقط.</p></section>
+<section id="learn" class="view"><button class="back" onclick="openView('home')">→ الرئيسية</button><h2>رحلتك في العلم 📚</h2><div class="panel"><h3>مسار المعرفة القصير</h3><p>خصص دقائق قليلة كل يوم لتعلّم شيء جديد، ثم دوّن ما استفدته.</p><ul><li>اليوم الأول: تعلّم مهارة جديدة.</li><li>اليوم الثاني: اقرأ موضوعاً علمياً موثوقاً.</li><li>اليوم الثالث: لخّص ما تعلمته بكلماتك.</li><li>اليوم الرابع: شارك معلومة نافعة مع أسرتك.</li></ul><p class="muted">هذا نموذج إرشادي، ويمكن تطويره لاحقاً إلى دروس ومصادر موثقة.</p></div></section>
+<section id="encyclopedia" class="view"><button class="back" onclick="openView('home')">→ الرئيسية</button><h2>موسوعة لا تتوقف 🔎</h2><div class="panel"><h3>معلومة اليوم</h3><p>الماء يشكّل جزءاً أساسياً من دورة الحياة على الأرض؛ فهو ينتقل بين البحار والجو واليابسة عبر التبخر والتكاثف والهطول.</p></div><div class="panel"><h3>كيف نتحقق من المعلومة؟</h3><p>ابحث عن مصدر علمي أو تعليمي موثوق، وقارن المعلومة بأكثر من مرجع، وانتبه إلى تاريخ النشر.</p></div></section>
+<section id="quiz" class="view"><button class="back" onclick="openView('home')">→ الرئيسية</button><h2>تحدي المعرفة 🧠</h2><div class="panel"><div class="muted" id="quizCount">سؤال 1 من 3</div><h3 id="question"></h3><div id="answers"></div><p id="feedback" class="muted" aria-live="polite"></p><button class="btn" id="nextQ" style="display:none" onclick="nextQuestion()">السؤال التالي</button></div></section>
+<section id="map" class="view"><button class="back" onclick="openView('home')">→ الرئيسية</button><h2>خريطة الأثر 🗺️</h2><div class="panel"><h3>سجّل أثرك اليوم</h3><p class="muted">اكتب عملاً طيباً قمت به أو تنوي القيام به.</p><input id="impactInput" placeholder="مثلاً: ساعدت أحد أفراد أسرتي"><button class="btn" style="margin-top:10px" onclick="addImpact()">إضافة إلى سجل أثري</button></div><div id="impactList"></div></section>
+<section id="listen" class="view"><button class="back" onclick="openView('home')">→ الرئيسية</button><h2>اسمع وتعلّم 🎧</h2><div class="panel"><h3>مساحة الاستماع</h3><p>هنا يمكن لاحقاً إضافة تلاوات ومواد صوتية ودروس قصيرة من مصادر موثوقة بعد اختيارها والتحقق من حقوق استخدامها.</p><p class="muted">لا توجد ملفات صوتية مضافة في هذه النسخة التجريبية.</p></div></section>
+<section id="kids" class="view"><button class="back" onclick="openView('home')">→ الرئيسية</button><h2>براعم الخير 🌼</h2><div class="panel"><h3>قصة قيمة: الأمانة</h3><p>وجد طفل قلماً في ساحة المدرسة، فبحث عن صاحبه وسلّمه إليه. فرح صاحبه، وشعر الطفل بالسعادة لأنه اختار الأمانة.</p><h3>سؤال صغير</h3><p>ماذا تفعل إذا وجدت شيئاً لا يخصك؟</p><button class="btn light" onclick="toast('أحسنت! الأمانة خُلُق جميل 🌟')">أعيده إلى صاحبه</button></div><div class="panel"><h3>شجرة الخير 🌳</h3><p>كلما فعلت عملاً طيباً، أضف ورقة إلى شجرتك.</p><button class="btn" onclick="addLeaf()">أضف ورقة خير 🍃</button><p id="leafCount" class="muted">أوراق شجرتك: 0</p></div><p class="muted">أنشطة الأطفال هنا فردية وآمنة؛ لا توجد محادثات عامة أو ملفات شخصية.</p></section>
+<section id="ramadan" class="view"><button class="back" onclick="openView('home')">→ الرئيسية</button><h2>رفيق رمضان 🌙</h2><div class="panel"><h3>30 يوماً من الخير</h3><p>اجعل لكل يوم نية طيبة وعمل خير تستطيع الاستمرار عليه.</p><ul><li>اليوم 1: صلة الرحم.</li><li>اليوم 2: كلمة طيبة.</li><li>اليوم 3: مساعدة في المنزل.</li><li>اليوم 4: مشاركة علم نافع.</li><li>اليوم 5: الدعاء للآخرين.</li></ul><p class="muted">يمكن إضافة بقية الأيام والورد اليومي وتقويم رمضان لاحقاً. مواقيت الصلاة والإفطار غير مضافة؛ يجب ربطها بمصدر موثوق وموقع المدينة.</p></div><div class="panel"><h3>فانوس براعم الخير 🏮</h3><p>ما العمل الطيب الذي ستقدمه اليوم؟</p><input id="ramadanIdea" placeholder="اكتب نيتك لليوم"><button class="btn light" style="margin-top:10px" onclick="saveRamadan()">حفظ النية</button></div></section>
+</main>
+<footer>أثر لا ينقطع · نسخة أولية مجانية قابلة للتطوير</footer>
+</div>
+<nav><div class="navinner">
+<button class="navbtn active" data-nav="home" onclick="openView('home')"><strong>⌂</strong>الرئيسية</button>
+<button class="navbtn" data-nav="good" onclick="openView('good')"><strong>♡</strong>الخير</button>
+<button class="navbtn" data-nav="quiz" onclick="openView('quiz')"><strong>✧</strong>التحدي</button>
+<button class="navbtn" data-nav="kids" onclick="openView('kids')"><strong>❀</strong>الأطفال</button>
+</div></nav><div class="toast" id="toast" role="status"></div>
+<script>
+const $=id=>document.getElementById(id);
+const deeds=[
+["ابدأ بابتسامة طيبة","الكلمة الطيبة والابتسامة من أبواب الخير التي يسهل تقديمها."],
+["ساعد في ترتيب مكان مشترك","المبادرة الصغيرة تخفف عن الآخرين."],
+["اتصل بقريب أو اسأل عنه","صلة الناس والاهتمام بهم أثر جميل."],
+["شارك معلومة نافعة","تحقق من صحتها ثم شاركها بلطف."],
+["اشكر شخصاً قدّم لك معروفاً","التقدير يصنع أثراً طيباً."]
+];
+const deedItems=["ابتسم في وجه من تلقاه","ساعد أحد أفراد أسرتك","اسأل عن قريب أو صديق","أزل شيئاً مؤذياً من الطريق بأمان","قل كلمة شكر صادقة","شارك كتاباً أو معلومة نافعة","رتّب مكاناً مشتركاً"];
+const questions=[
+{q:"ما الكوكب المعروف بالكوكب الأحمر؟",a:["الزهرة","المريخ","زحل"],c:1},
+{q:"ما العملية التي يتحول فيها الماء السائل إلى بخار؟",a:["التكاثف","التجمد","التبخر"],c:2},
+{q:"أيّ هذه الصفات تعني حفظ الحقوق وأداءها؟",a:["الأمانة","العجلة","التردد"],c:0}
+];
+let qi=0,score=0,answered=false;
+function openView(id){document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));$(id).classList.add('active');document.querySelectorAll('.navbtn').forEach(b=>b.classList.toggle('active',b.dataset.nav===id));window.scrollTo({top:0,behavior:'smooth'});if(id==='quiz'&&!$('question').textContent)renderQuestion()}
+function toast(msg){const t=$('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',2200)}
+function getCount(){return Number(localStorage.getItem('athar_done')||0)}
+function updateProgress(){let n=getCount();$('progressText').textContent=`أنجزت ${n} أعمال خيرية على هذا الجهاز.`;$('progressBar').style.width=(n%11)*9.09+'%'}
+function completeDeed(){localStorage.setItem('athar_done',getCount()+1);toast('تقبّل الله منك، أثرك جميل 🌿');updateProgress();nextDeed()}
+let deedIndex=Number(localStorage.getItem('athar_deed')||0);
+function nextDeed(){deedIndex=(deedIndex+1)%deeds.length;localStorage.setItem('athar_deed',deedIndex);$('deedTitle').textContent=deeds[deedIndex][0];$('deedText').textContent=deeds[deedIndex][1]}
+function renderDeeds(){$('deedList').innerHTML=deedItems.map((d,i)=>`<div class="panel"><b>${d}</b><button class="btn light" style="float:left" onclick="recordGood()">تم ✓</button><div style="clear:both"></div></div>`).join('')}
+function recordGood(){localStorage.setItem('athar_done',getCount()+1);updateProgress();toast('بارك الله فيك 🌱')}
+function saveReflection(){localStorage.setItem('athar_reflection',$('reflection').value);toast('تم حفظ تأملك على جهازك')}
+function renderQuestion(){let q=questions[qi];$('quizCount').textContent=`سؤال ${qi+1} من ${questions.length}`;$('question').textContent=q.q;$('answers').innerHTML=q.a.map((a,i)=>`<button class="option" onclick="chooseAnswer(${i})">${a}</button>`).join('');$('feedback').textContent='';$('nextQ').style.display='none';answered=false}
+function chooseAnswer(i){if(answered)return;answered=true;let q=questions[qi];document.querySelectorAll('.option').forEach((b,j)=>{if(j===q.c)b.classList.add('correct');else if(j===i)b.classList.add('wrong');b.disabled=true});if(i===q.c){score++;$('feedback').textContent='إجابة صحيحة! أحسنت 🌟'}else $('feedback').textContent='ليست الإجابة الصحيحة، جرّب السؤال التالي.';$('nextQ').style.display='inline-block';$('nextQ').textContent=qi===questions.length-1?'عرض النتيجة':'السؤال التالي'}
+function nextQuestion(){qi++;if(qi>=questions.length){$('question').textContent=`نتيجتك: ${score} من ${questions.length}`;$('answers').innerHTML='';$('feedback').textContent='شكراً لمشاركتك في التحدي!';$('nextQ').textContent='إعادة التحدي';$('nextQ').onclick=()=>{qi=0;score=0;$('nextQ').onclick=nextQuestion;renderQuestion()};return}renderQuestion()}
+function addImpact(){let v=$('impactInput').value.trim();if(!v)return toast('اكتب أثرك أولاً');let arr=JSON.parse(localStorage.getItem('athar_impacts')||'[]');arr.unshift(v);localStorage.setItem('athar_impacts',JSON.stringify(arr));$('impactInput').value='';renderImpacts();toast('أُضيف إلى سجل أثرك')}
+function renderImpacts(){let arr=JSON.parse(localStorage.getItem('athar_impacts')||'[]');$('impactList').innerHTML=arr.map(x=>`<div class="panel">🌿 ${escapeHtml(x)}</div>`).join('')}
+function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function addLeaf(){let n=Number(localStorage.getItem('athar_leaves')||0)+1;localStorage.setItem('athar_leaves',n);$('leafCount').textContent=`أوراق شجرتك: ${n} 🍃`;toast('كبرت شجرتك بعمل طيب!')}
+function saveRamadan(){localStorage.setItem('athar_ramadan', $('ramadanIdea').value);toast('حُفظت نيتك على جهازك')}
+function init(){let d=new Date();$('today').textContent=d.toLocaleDateString('ar-SA',{weekday:'long',day:'numeric',month:'long'});$('deedTitle').textContent=deeds[deedIndex][0];$('deedText').textContent=deeds[deedIndex][1];renderDeeds();updateProgress();renderImpacts();$('reflection').value=localStorage.getItem('athar_reflection')||'';$('leafCount').textContent=`أوراق شجرتك: ${localStorage.getItem('athar_leaves')||0} 🍃`;$('ramadanIdea').value=localStorage.getItem('athar_ramadan')||''}
+init();
+if('serviceWorker' in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
+</script>
+</body></html>
